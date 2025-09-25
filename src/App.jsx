@@ -139,7 +139,7 @@ function App() {
           overflow: hidden;
         }
         .sidebar {
-          background-color: #2c3e50; /* Darker, more modern blue */
+          background-color: #000000ff; /* Darker, more modern blue */
           color: white;
           padding: 25px;
           width: 300px;
