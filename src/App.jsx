@@ -61,7 +61,7 @@ function App() {
           2. Replace the 'src' value below with the path to your image, like '/my-photo.jpg'.
         */}
         <img
-          src="public/my-photo.png"
+          src="/my-photo.png"
           alt="Jeric Lleyton Yabut"
           className="photo"
         />
